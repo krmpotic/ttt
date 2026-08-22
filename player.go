@@ -1,6 +1,6 @@
 package main
 
-type Player int
+type Player int8
 
 const (
 	O    = Player(-1)
